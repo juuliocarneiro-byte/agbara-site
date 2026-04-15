@@ -2,12 +2,12 @@ export default function PercussaoPage() {
   return (
     <main className="min-h-screen bg-black text-white">
       {/* HERO */}
-      <section className="relative bg-black">
+      <section className="relative bg-black pt-16">
         <div className="relative w-full">
           <img
             src="/imagens/percussao/hero.jpg"
             alt="Oficina de Percussão"
-            className="block h-auto w-full grayscale"
+            className="block h-auto w-full"
           />
 
           <div className="absolute inset-0 bg-black/45" />
@@ -16,12 +16,12 @@ export default function PercussaoPage() {
             <div className="mx-auto max-w-6xl">
               <a
                 href="/"
-                className="mb-6 inline-block rounded-full border border-zinc-400 px-5 py-2 text-sm font-semibold uppercase tracking-[0.2em] text-zinc-300 transition hover:border-white hover:text-white"
+                className="mb-6 inline-block rounded-full border border-yellow-400 px-5 py-2 text-sm font-semibold uppercase tracking-[0.2em] text-yellow-400 transition hover:bg-yellow-400 hover:text-black"
               >
                 Voltar ao início
               </a>
 
-              <p className="mb-3 text-sm uppercase tracking-[0.3em] text-zinc-300">
+              <p className="mb-3 text-sm uppercase tracking-[0.3em] text-yellow-400">
                 Oficina
               </p>
 
@@ -30,8 +30,8 @@ export default function PercussaoPage() {
               </h1>
 
               <p className="mt-4 max-w-3xl text-base leading-7 text-zinc-200 md:text-xl md:leading-9">
-                Atividade em fase de definição. Em breve, novas informações
-                sobre horários, responsáveis e formato das aulas.
+                Ritmo, musicalidade, expressão e fortalecimento cultural através
+                da percussão.
               </p>
             </div>
           </div>
@@ -42,23 +42,26 @@ export default function PercussaoPage() {
       <section className="bg-[#111] px-6 py-20">
         <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-2">
           <div className="rounded-3xl border border-zinc-800 bg-black p-8">
-            <p className="mb-3 text-sm uppercase tracking-[0.25em] text-zinc-300">
-              Status
+            <p className="mb-3 text-sm uppercase tracking-[0.25em] text-yellow-400">
+              Informações
             </p>
 
             <h2 className="mb-8 text-3xl font-bold uppercase">
-              Informações em definição
+              Detalhes da oficina
             </h2>
 
             <div className="space-y-5 text-lg text-zinc-300">
               <p>
-                <span className="font-bold text-white">Horário:</span> Em
-                definição
+                <span className="font-bold text-white">Dia:</span> Quarta-feira
               </p>
 
               <p>
-                <span className="font-bold text-white">Professor:</span> Em
-                definição
+                <span className="font-bold text-white">Horário:</span> 19:00
+              </p>
+
+              <p>
+                <span className="font-bold text-white">Professores:</span>{" "}
+                Gabriel e Eduardo
               </p>
 
               <p>
@@ -69,16 +72,18 @@ export default function PercussaoPage() {
           </div>
 
           <div className="rounded-3xl border border-zinc-800 bg-black p-8">
-            <p className="mb-3 text-sm uppercase tracking-[0.25em] text-zinc-300">
+            <p className="mb-3 text-sm uppercase tracking-[0.25em] text-yellow-400">
               Sobre a atividade
             </p>
 
-            <h2 className="mb-8 text-3xl font-bold uppercase">Em breve</h2>
+            <h2 className="mb-8 text-3xl font-bold uppercase">
+              Vivência e ritmo
+            </h2>
 
             <p className="text-lg leading-8 text-zinc-300">
-              Esta oficina já possui página ativa no site, mas as informações
-              completas ainda estão sendo organizadas. Em breve, esta área será
-              atualizada com mais detalhes, fotos e vídeo.
+              A oficina de percussão promove vivência musical, expressão
+              coletiva e conexão com a cultura afro-brasileira, reunindo ritmo,
+              aprendizado e comunidade em movimento.
             </p>
           </div>
         </div>
@@ -87,7 +92,7 @@ export default function PercussaoPage() {
       {/* IMAGEM */}
       <section className="bg-black px-6 py-20">
         <div className="mx-auto max-w-6xl">
-          <p className="mb-3 text-sm uppercase tracking-[0.25em] text-zinc-300">
+          <p className="mb-3 text-sm uppercase tracking-[0.25em] text-yellow-400">
             Imagem principal
           </p>
 
@@ -99,7 +104,7 @@ export default function PercussaoPage() {
             <img
               src="/imagens/percussao/hero.jpg"
               alt="Imagem da oficina de percussão"
-              className="w-full rounded-2xl object-cover grayscale"
+              className="w-full rounded-2xl object-cover"
             />
           </div>
         </div>

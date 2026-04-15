@@ -2,7 +2,16 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="bg-black text-white">
+    <main
+      className="min-h-screen text-white"
+      style={{
+        backgroundColor: "#000000",
+        backgroundImage: "url('/imagens/Texturas/padrao.jpg')",
+        backgroundRepeat: "repeat",
+        backgroundSize: "520px auto",
+        backgroundPosition: "top left",
+      }}
+    >
       {/* HERO */}
       <section id="inicio" className="bg-black pt-16">
         <div className="relative w-full">
@@ -32,7 +41,7 @@ export default function Home() {
       {/* SOBRE */}
       <section
         id="sobre"
-        className="bg-[linear-gradient(180deg,#120807_0%,#0b0b0b_100%)] px-6 py-24"
+        className="bg-[linear-gradient(180deg,rgba(18,8,7,0.72)_0%,rgba(11,11,11,0.72)_100%)] px-6 py-24"
       >
         <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-2 md:items-center">
           <div>
@@ -46,7 +55,7 @@ export default function Home() {
           </div>
 
           <div>
-            <div className="rounded-3xl border border-yellow-500/15 bg-[#16100d] p-8 shadow-[0_0_40px_rgba(255,200,0,0.04)]">
+            <div className="rounded-3xl border border-yellow-500/15 bg-[#16100d]/85 p-8 shadow-[0_0_40px_rgba(255,200,0,0.04)]">
               <p className="text-lg leading-8 text-zinc-200">
                 O Agbara Dudu é um espaço de valorização da cultura negra,
                 promovendo encontros, vivências e ações que fortalecem a
@@ -60,7 +69,7 @@ export default function Home() {
       {/* ATIVIDADES */}
       <section
         id="atividades"
-        className="bg-[linear-gradient(180deg,#0b0b0b_0%,#140909_100%)] px-6 py-24"
+        className="bg-[linear-gradient(180deg,rgba(11,11,11,0.68)_0%,rgba(20,9,9,0.68)_100%)] px-6 py-24"
       >
         <div className="mx-auto max-w-6xl">
           <p className="mb-3 text-sm uppercase tracking-[0.28em] text-yellow-400">
@@ -79,7 +88,7 @@ export default function Home() {
           <div className="grid gap-6 md:grid-cols-3">
             {/* CAPOEIRA */}
             <Link href="/capoeira" className="block">
-              <div className="group overflow-hidden rounded-2xl border border-yellow-500/25 bg-[#18110d] transition duration-300 hover:-translate-y-1 hover:border-yellow-400/60 hover:shadow-[0_12px_40px_rgba(255,196,0,0.12)]">
+              <div className="group overflow-hidden rounded-2xl border border-yellow-500/25 bg-[#18110d]/92 transition duration-300 hover:-translate-y-1 hover:border-yellow-400/60 hover:shadow-[0_12px_40px_rgba(255,196,0,0.12)]">
                 <div className="overflow-hidden">
                   <img
                     src="/imagens/capoeira/hero.jpg"
@@ -92,36 +101,40 @@ export default function Home() {
                   <h3 className="text-xl font-bold uppercase text-yellow-300">
                     Capoeira
                   </h3>
+
+                  <p className="mt-1 text-sm text-zinc-300">
+                    Terça e Quinta • 19:00
+                  </p>
                 </div>
               </div>
             </Link>
 
             {/* PERCUSSÃO */}
             <Link href="/percussao" className="block">
-              <div className="group overflow-hidden rounded-2xl border border-zinc-700 bg-[#161616] transition duration-300 hover:-translate-y-1 hover:border-red-600/60 hover:shadow-[0_10px_30px_rgba(220,38,38,0.10)]">
-                <div className="relative overflow-hidden">
+              <div className="group overflow-hidden rounded-2xl border border-yellow-500/30 bg-[#18110d]/92 transition duration-300 hover:-translate-y-1 hover:border-yellow-400/60 hover:shadow-[0_12px_40px_rgba(255,196,0,0.10)]">
+                <div className="overflow-hidden">
                   <img
                     src="/imagens/percussao/hero.jpg"
                     alt="Oficina de Percussão"
-                    className="h-64 w-full object-cover grayscale transition duration-500 group-hover:scale-105"
+                    className="h-64 w-full object-cover transition duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-black/35" />
-                  <div className="absolute right-3 top-3 rounded-full bg-zinc-900/90 px-3 py-1 text-xs font-bold uppercase tracking-[0.2em] text-zinc-300">
-                    Em definição
-                  </div>
                 </div>
 
-                <div className="bg-[#111] p-5">
-                  <h3 className="text-xl font-bold uppercase text-zinc-200">
+                <div className="bg-[linear-gradient(180deg,#1d140f_0%,#130d09_100%)] p-5">
+                  <h3 className="text-xl font-bold uppercase text-yellow-300">
                     Oficina de Percussão
                   </h3>
+
+                  <p className="mt-1 text-sm text-zinc-300">
+                    Quarta-feira • 19:00
+                  </p>
                 </div>
               </div>
             </Link>
 
             {/* PRODUÇÃO CULTURAL */}
             <Link href="/cultural" className="block">
-              <div className="group overflow-hidden rounded-2xl border border-zinc-700 bg-[#161616] transition duration-300 hover:-translate-y-1 hover:border-green-600/60 hover:shadow-[0_10px_30px_rgba(22,163,74,0.10)]">
+              <div className="group overflow-hidden rounded-2xl border border-zinc-700 bg-[#161616]/92 transition duration-300 hover:-translate-y-1 hover:border-green-600/60 hover:shadow-[0_10px_30px_rgba(22,163,74,0.10)]">
                 <div className="relative overflow-hidden">
                   <img
                     src="/imagens/cultural/hero.jpg"
@@ -148,9 +161,9 @@ export default function Home() {
       {/* CONTATO */}
       <section
         id="contato"
-        className="border-t border-white/5 bg-[#0c0c0c] px-6 py-24"
+        className="border-t border-white/5 bg-[#0c0c0c]/78 px-6 py-24"
       >
-        <div className="mx-auto max-w-5xl rounded-[2rem] border border-yellow-500/10 bg-[linear-gradient(135deg,#111111_0%,#1a0b09_35%,#0f120a_70%,#111111_100%)] p-10 shadow-[0_0_50px_rgba(0,0,0,0.35)] md:p-14">
+        <div className="mx-auto max-w-5xl rounded-[2rem] border border-yellow-500/10 bg-[linear-gradient(135deg,rgba(17,17,17,0.92)_0%,rgba(26,11,9,0.92)_35%,rgba(15,18,10,0.92)_70%,rgba(17,17,17,0.92)_100%)] p-10 shadow-[0_0_50px_rgba(0,0,0,0.35)] md:p-14">
           <div className="text-center">
             <p className="mb-3 text-sm uppercase tracking-[0.28em] text-yellow-400">
               Contato
@@ -196,7 +209,7 @@ export default function Home() {
       </section>
 
       {/* RODAPÉ */}
-      <footer className="border-t border-yellow-500/10 bg-black px-6 py-10">
+      <footer className="border-t border-yellow-500/10 bg-black/80 px-6 py-10">
         <div className="mx-auto flex max-w-6xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="text-sm uppercase tracking-[0.28em] text-yellow-400">
